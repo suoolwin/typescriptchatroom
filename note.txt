@@ -116,3 +116,16 @@ npm run watch
     npm install date-fns --save 
 
 -------------------------------------------------------------------
+
+=> Deploy on render.com 
+
+new > Static Site 
+Public Directory = ./ 
+
+
+=> Give domain access
+
+Firebase > Authentication > Settings > Authorized domain > add your domain eg: typescriptchatroomappb1.onrender.com
+
+
+-------------------------------------------------------------------
